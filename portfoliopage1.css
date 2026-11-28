@@ -1,0 +1,1259 @@
+* {
+  margin-top: 0%;
+  margin-left: 0%;
+  margin-right: 0%;
+  margin-bottom: 0%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+body {
+  background-color: #ffffff;
+  background-color: #f4f4f0;
+}
+
+.navbar {
+  display: flex;
+  width: 100%;
+  height: auto;
+  background-color: #14243a;
+  overflow-x: visible;
+}
+
+@font-face {
+  font-family: emirate;
+  src: url(./Assets/Emirates-Bold.ttf);
+}
+@font-face {
+  font-family: ayo;
+  src: url(./Assets/BlackOpsOne-Regular.ttf);
+}
+.logo_image {
+  border-radius: 5px;
+  margin-left: 30px;
+}
+.logo {
+  padding-top: 10px;
+  border: none red solid;
+  height: auto;
+  width: auto;
+}
+.link_box {
+  margin-left: 650px;
+  margin-top: 25px;
+  display: flex;
+  column-gap: 80px;
+  .link {
+    color: #ffffff;
+    font-size: x-large;
+    font-weight: bolder;
+    text-decoration: none;
+    font-family: emirate;
+  }
+}
+
+.link:hover {
+  color: red;
+}
+
+.menu {
+  top: 10px;
+  left: 10%;
+  display: flex;
+  width: auto;
+  border: none red solid;
+  height: 34px;
+  position: relative;
+  overflow-x: visible;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 0;
+  border: none red solid;
+  height: auto;
+  row-gap: 20px;
+  /* display: flex;
+    flex-direction: column; */
+  a {
+    color: black;
+    font-size: larger;
+    font-style: italic;
+    font-weight: 700;
+    text-decoration: none;
+    display: none;
+  }
+}
+
+.menu:hover {
+  width: 200px;
+  height: 200px;
+  .dropdown {
+    top: 0px;
+    background-color: black;
+    border-radius: 10px;
+  }
+  a {
+    margin: 15px;
+    display: flex;
+    color: white;
+  }
+  a:hover {
+    background-color: white;
+    color: blue;
+    border-radius: 2px;
+  }
+}
+.menu {
+  display: none;
+}
+.main {
+  display: flex;
+  width: auto;
+  height: auto;
+}
+.big {
+  height: 500px;
+  width: 500px;
+  border: none red solid;
+  background-color: black;
+  margin-left: 200px;
+  margin-top: 35px;
+  border-radius: 50%;
+  background-color: #d6e1ec;
+  overflow-y: flow;
+  animation-name: big_circle;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-delay: 0;
+  animation-timing-function: ease-in-out;
+}
+
+@keyframes big_circle {
+  20% {
+    transform: scale(0.9);
+    background-color: rgb(134, 182, 189);
+  }
+  40% {
+    /* transform: scale(0.9); */
+    background-color: rgb(158, 113, 113);
+  }
+  60% {
+    background-color: rgb(87, 87, 199);
+  }
+  60% {
+    background-color: rgb(129, 129, 55);
+  }
+  60% {
+    background-color: rgb(129, 129, 55);
+  }
+  80% {
+    background-color: rgba(0, 0, 0, 0.603);
+  }
+}
+
+.small {
+  width: 350px;
+  height: 500px;
+  margin-top: 30px;
+  border-radius: 4%;
+  margin-left: -425px;
+  background-image: url(./Assets/me-in-suit.jpeg);
+  background-position: center;
+  background-size: cover;
+  background-color: aqua;
+  animation-name: small_circle;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-delay: 0;
+  animation-timing-function: ease-in-out;
+}
+
+@keyframes small_circle {
+  20% {
+    transform: scale(1);
+  }
+}
+
+.ayo {
+  font-family: ayo;
+  color: #14243a;
+  font-size: 2rem;
+  margin-top: 40px;
+  margin-left: 30px;
+}
+.im_data_analysis {
+  font-family: emirate;
+  font-size: 1.5rem;
+  color: #14243ab9;
+}
+.long_writeup {
+  margin-top: 30px;
+  font-family: emirate;
+  font-size: 1rem;
+  color: #14243ab9;
+  margin-right: 10px;
+}
+.items {
+  display: flex;
+  flex-direction: column;
+}
+.barchart {
+  display: none;
+  margin-top: 30px;
+  width: 90px;
+  height: 80px;
+  border: none red solid;
+}
+.barchart_logo {
+  margin: 10px;
+  margin-left: -1px;
+}
+.piechart {
+  display: none;
+  width: 90px;
+  height: 80px;
+  border: none red solid;
+  margin-top: 350px;
+}
+.piechart_logo {
+  margin: 10px;
+  margin-left: -1px;
+}
+
+.Contact {
+  padding-left: 75px;
+  align-content: center;
+  width: 250px;
+  height: 50px;
+  margin-left: -92%;
+  margin-top: 450px;
+  border: none red solid;
+  border-radius: 20px;
+  a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-family: emirate;
+    color: black;
+  }
+}
+
+.contact1:hover {
+  color: blue;
+  transform: scale(1.9);
+}
+
+.first_section {
+  display: flex;
+  width: auto;
+  height: auto;
+}
+.line1 {
+  column-gap: 10px;
+  margin-left: 30px;
+  align-content: center;
+  margin-top: 70px;
+  display: flex;
+}
+.main_line {
+  margin-top: 12px;
+  width: 50px;
+  height: 1px;
+  border: 2px black solid;
+}
+.my_project {
+  font-size: larger;
+  font-family: emirate;
+  color: rgba(0, 0, 0, 0.623);
+}
+
+.Featured {
+  margin-top: 12px;
+  margin-left: 30px;
+  font-size: 1.5rem;
+  font-family: ayo;
+}
+.Here {
+  margin-top: 12px;
+  margin-left: 30px;
+  color: rgba(0, 0, 0, 0.623);
+  font-size: 1rem;
+  font-family: emirate;
+}
+.parent {
+  margin-left: 30px;
+  padding-bottom: 10px;
+  width: auto;
+  height: auto;
+  display: grid;
+  column-gap: 20px;
+  row-gap: 20px;
+  grid-template-columns: repeat(2, 400px);
+  grid-template-rows: repeat(2, 270px);
+}
+.child {
+  border-left: 1px rgba(51, 49, 49, 0.39) solid;
+  border-radius: 20px;
+  box-shadow: 4px 4px 4px 4px lightgrey;
+}
+
+
+.one {
+  display: flex;
+  column-gap: 10px;
+}
+.microsoft {
+  margin-top: 20px;
+  margin-left: 10px;
+  width: 100px;
+  border: none red solid;
+  height: 40%;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-MaLeb5KXw3EAicTfxc2PXKko8YhcTmK_uSw-9nImug&s=10);
+  background-position: center;
+  background-size: cover;
+}
+.sales {
+  font-size: larger;
+  color: black;
+  font-family: emirate;
+  margin-top: 30px;
+}
+.analyzed {
+  font-size: 0.9rem;
+  color: rgba(0, 0, 0, 0.623);
+  font-family: emirate;
+  margin-top: 10px;
+}
+.Tools_things {
+  color: rgba(0, 0, 0, 0.623);
+  display: flex;
+  column-gap: 10px;
+  font-family: emirate;
+}
+.View_project1 {
+  display: flex;
+  border-radius: 30px;
+  column-gap: 2px;
+  align-items: center;
+  width: 140px;
+  height: 50px;
+  margin-top: 30px;
+  margin-left: -50px;
+  text-decoration: none;
+  border: 1px rgba(51, 49, 49, 0.39) solid;
+  padding: 5px;
+  color: black;
+}
+.arrow {
+  margin-top: 5px;
+}
+.View_project1:hover {
+  background-color: #14243a;
+  color: white;
+}
+.two {
+  display: flex;
+  column-gap: 10px;
+}
+.microsoft2 {
+  margin-top: 20px;
+  margin-left: 10px;
+  width: 100px;
+  background-color: plum;
+  border: none red solid;
+  height: 30%;
+  border-radius: 20px;
+  background-image: url(https://png.pngtree.com/png-clipart/20241112/original/pngtree-growth-trend-chart-icon-vector-set-profit-graph-illustration-sign-collection-png-image_16920717.png);
+  background-position: center;
+  background-size: cover;
+}
+.View_project2 {
+  display: flex;
+  border-radius: 30px;
+  column-gap: 2px;
+  align-items: center;
+  width: 140px;
+  height: 50px;
+  margin-top: 30px;
+  margin-left: 25px;
+  text-decoration: none;
+  border: 1px rgba(51, 49, 49, 0.39) solid;
+  padding: 5px;
+  color: black;
+}
+.arrow2 {
+  margin-top: 5px;
+}
+.View_project2:hover {
+  background-color: #14243a;
+  color: white;
+}
+.three {
+  display: flex;
+  column-gap: 10px;
+}
+.microsoft3 {
+  margin-top: 20px;
+  margin-left: 10px;
+  width: 100px;
+  border: none red solid;
+  height: 30%;
+  border-radius: 20px;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQtrnA3BXi0_x8XeOqG-tY_FDN6UUZxzP97Po_F67J4A&s=10);
+  background-position: center;
+  background-size: cover;
+}
+
+.View_project3 {
+  display: flex;
+  border-radius: 30px;
+  column-gap: 2px;
+  align-items: center;
+  width: 140px;
+  height: 50px;
+  margin-top: 30px;
+  margin-left: 25px;
+  text-decoration: none;
+  border: 1px rgba(51, 49, 49, 0.39) solid;
+  padding: 5px;
+  color: black;
+}
+.arrow3 {
+  margin-top: 5px;
+}
+.View_project3:hover {
+  background-color: #14243a;
+  color: white;
+}
+
+.four {
+  display: flex;
+}
+.microsoft4 {
+  margin-top: 20px;
+  margin-left: 10px;
+  width: 100px;
+  border: none red solid;
+  height: 30%;
+  border-radius: 20px;
+  background-image: url(./Assets/Power-BI-Logo.png);
+  background-position: center;
+  background-size: cover;
+}
+.bounce {
+  margin-left: 1px;
+  position: fixed;
+  top: 600px;
+  animation-name: bounce;
+  animation-play-state: running;
+  animation-duration: 2s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.Contact_section {
+  width: auto;
+  height: auto;
+}
+.parent2 {
+  margin-left: 30px;
+  width: auto;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 330px);
+  row-gap: 20px;
+  grid-template-rows: repeat(1, 100px);
+
+  .child2 {
+    border: none red solid;
+  }
+}
+.email_flex {
+  display: flex;
+  column-gap: 10px;
+}
+.email_box {
+  align-content: center;
+  width: 50px;
+  height: 50px;
+  border: #14243a solid 1px;
+  padding-left: 10px;
+  border-radius: 50%;
+  background-color: #14243a;
+}
+.email_font {
+  font-size: large;
+  font-family: emirate;
+}
+
+.ayobamisogo {
+  margin-top: -18px;
+  font-size: medium;
+  font-family: emirate;
+  margin-left: 55px;
+  color: #14243ab9;
+}
+.footer {
+  align-content: center;
+  width: auto;
+  height: 100%;
+  background-color: #14243a;
+}
+.Y2026 {
+  display: flex;
+  column-gap: 10px;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+.copywrite {
+  margin-top: 0px;
+}
+.copy_writing {
+  color: white;
+  font-family: emirate;
+  margin-top: 0px;
+}
+.skills_section {
+}
+.parent4 {
+  margin-left: 30px;
+  width: auto;
+  height: auto;
+  display: grid;
+  overflow-y: hidden;
+  grid-template-columns: repeat(2, 445px);
+  grid-template-rows: repeat(2, 100px);
+  row-gap: 20px;
+  column-gap: 20px;
+  .child4 {
+    padding-left: 10px;
+    border-left: 3px #e5a138 solid;
+  }
+  .one4 {
+    .main_writing {
+      font-size: 1.5rem;
+      font-family: emirate;
+    }
+    .sub_writing {
+      font-family: emirate;
+      font-size: 0.93rem;
+      color: #14243ab9;
+    }
+  }
+  .two4 {
+    .main_writing {
+      font-size: 1.4rem;
+      font-family: emirate;
+    }
+    .sub_writing {
+      font-family: emirate;
+      font-size: 0.93rem;
+      color: #14243ab9;
+    }
+  }
+  .three4 {
+    .main_writing {
+      font-size: 1.4rem;
+      font-family: emirate;
+    }
+    .sub_writing {
+      font-family: emirate;
+      font-size: 0.93rem;
+      color: #14243ab9;
+    }
+  }
+  .four4 {
+    .main_writing {
+      font-size: 1.3rem;
+      font-family: emirate;
+    }
+    .sub_writing {
+      font-family: emirate;
+      font-size: 0.93rem;
+      color: #14243ab9;
+    }
+  }
+}
+.child4:hover {
+  margin-left: 4px;
+  transform: scale(1.02);
+  width: 345px;
+}
+.bottom_line {
+  margin-right: 30px;
+  margin-left: 30px;
+  margin-top: 50px;
+  width: auto;
+  border: 0.01px solid lightgrey;
+}
+.monthly {
+  margin-left: 480px;
+  margin-top: 50px;
+  font-family: emirate;
+  font-size: larger;
+}
+.created_barchart5 {
+  transform: rotate(180deg);
+  margin-left: 450px;
+  margin-right: 30px;
+  column-gap: 8px;
+  margin-top: 30px;
+  display: flex;
+  /* border: 1px grey solid; */
+  border-radius: 20px;
+  box-shadow: 4px 4px 4px 4px lightgrey;
+  width: 435px;
+  height: 250px;
+  background-color: white;
+  padding-left: 10px !important;
+}
+.barchartIN {
+  width: 30px;
+  height: 200px;
+  border: none green solid;
+}
+.elevenIN {
+  height: 50px;
+  background-color: rgb(241, 121, 121);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.tenIN {
+  height: 100px;
+  background-color: rgb(193, 238, 187);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.nineIN {
+  height: 80px;
+  background-color: rgb(209, 235, 206);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.eightIN {
+  height: 170px;
+  background-color: rgb(10, 190, 10);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.sevenIN {
+  background-color: rgb(173, 231, 185);
+  height: 110px;
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.sixIN {
+  height: 50px;
+  background-color: rgb(241, 121, 121);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.fiveIN {
+  height: 70px;
+  background-color: rgb(236, 158, 158);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.fourIN {
+  height: 130px;
+  background-color: rgb(124, 228, 110);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.threeIN {
+  height: 170px;
+  background-color: rgb(10, 190, 10);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.twoIN {
+  height: 190px;
+  background-color: rgb(0, 128, 21);
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.oneIN {
+  height: 20px;
+  background-color: red;
+  animation-name: lineincrease;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+.whatsapp-section{
+    justify-self: center;
+    margin-bottom: 30px;
+    width: 50%;
+    border: none solid gray;
+    height: max-content;
+    padding-bottom: 30px;
+    margin-left: 25px;
+    border-radius: 10px;
+    box-shadow: lightgrey 2px 2px 2px 4px;
+   
+  }
+  .whatsapp-section p{
+    justify-self: center;
+        color: #14243a;
+        font-family: emirate;
+    }
+  .whatsapp-section h3{
+    justify-self: center;
+    margin-top: 10px;
+    font-family: emirate;
+      color: #14243a;
+  }
+  input{
+    justify-self: center;
+    display: block;
+    margin-left: 10px;
+    outline: none;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border: green 2px solid;
+    font-family: emirate;
+    height: 50px;
+    width: 300px;
+    outline: none;
+    border-radius: 10px;
+  }
+  input:focus{
+    border: 2px solid black;
+  }
+  input::placeholder{
+     color: #14243a;  
+     font-size: 15px;
+  }
+
+  .message{
+    margin-left: 10px;
+    outline: none;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border: green 2px solid;
+    font-family: emirate;
+    height: 100px;
+    width: 300px;
+    outline: none;
+    border-radius: 10px;
+  }
+  .whatsappicon{
+    margin-bottom: -5px;
+    margin-right: 70px;
+  }
+  .send{
+        margin-bottom: -5px;
+        margin-left: -55px;
+        font-size: larger;
+
+  }
+  .whatsapp-btn{
+    justify-self: center;
+    width: 150px;
+    height: 40px;
+    margin-top: 30px;
+    margin-left:255px;
+    border-radius: 10px;
+    align-content: center;
+    background-color: green;
+    color: white;
+    border: green 2px solid;
+    font-family: emirate;
+    cursor: pointer;
+  }
+
+   
+  .whatsapp-btn:hover{
+    border: green 2px solid;
+  }
+
+
+
+  
+@media (width<=1024px) {
+  .navbar {
+    width: 100%;
+    height: auto;
+    .link_box {
+      display: flex;
+    }
+  }
+  body {
+    overflow-x: hidden;
+  }
+
+  .logo_image {
+    width: 100px;
+    height: 40px;
+    margin-top: 0%;
+  }
+
+  .menu {
+    display: inline-block;
+    margin-left: -1020px;
+
+    margin-top: 0%;
+  }
+  .menu:hover {
+    margin-left: -1050px;
+    width: auto;
+    height: auto;
+    .dropdown {
+      display: flex;
+      flex-direction: column;
+      top: 0px;
+      background-color: black;
+      border-radius: 10px;
+    }
+    a {
+      margin: 8px;
+      color: white;
+    }
+    a:hover {
+      background-color: white;
+      color: blue;
+      border-radius: 2px;
+    }
+  }
+  .main {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+  .big {
+    margin-top: 40px;
+    height: 350px;
+    width: 350px;
+    margin-left: 3%;
+    /* margin-left: 30px; */
+  }
+  .small {
+    margin-top: -350px;
+    /* margin-left: 80px; */
+    margin-left: 17%;
+    height: 350px;
+    width: 250px;
+  }
+  .items {
+    display: flex;
+    /* flex-direction: column; */
+  }
+  .barchart {
+    display: none;
+  }
+
+  .piechart {
+    display: none;
+  }
+  .Contact {
+    margin-left: 18%;
+    margin-top: -0px;
+  }
+  .parent {
+    margin-left: 30px;
+    width: auto;
+    height: auto;
+    display: grid;
+    column-gap: 20px;
+    row-gap: 20px;
+    grid-template-columns: repeat(1, 330px);
+    grid-template-rows: repeat(4, 280px);
+  }
+  .View_project1 {
+    margin-left: -120px;
+  }
+  .View_project2 {
+    margin-left: -38px;
+  }
+  .View_project3 {
+    margin-left: -108px;
+  }
+
+  .bounce {
+    margin-left: 1px;
+    position: fixed;
+    top: 600px;
+    animation-name: bounce;
+    animation-play-state: running;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  @keyframes bounce {
+    20% {
+      transform: translate(0px, -10px);
+    }
+  }
+
+  .Contact_section {
+    width: auto;
+    height: auto;
+  }
+  .parent2 {
+    margin-left: 30px;
+    width: auto;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(1, 330px);
+    row-gap: 20px;
+    grid-template-rows: repeat(3, 100px);
+
+    .child2 {
+      border: none red solid;
+    }
+  }
+  .email_flex {
+    display: flex;
+    column-gap: 10px;
+  }
+  .email_box {
+    align-content: center;
+    width: 50px;
+    height: 50px;
+    border: #14243a solid 1px;
+    padding-left: 10px;
+    border-radius: 50%;
+    background-color: #14243a;
+  }
+  .email_font {
+    font-size: large;
+    font-family: emirate;
+  }
+
+  .ayobamisogo {
+    margin-top: -18px;
+    font-size: medium;
+    font-family: emirate;
+    margin-left: 55px;
+    color: #14243ab9;
+  }
+  .footer {
+    align-content: center;
+    width: auto;
+    height: auto;
+    background-color: #14243a;
+  }
+  .Y2026 {
+    display: flex;
+    column-gap: 10px;
+    padding-top: 40px;
+    padding-bottom: 5px;
+    padding-left: 30px;
+  }
+  .copywrite {
+    margin-top: 0px;
+  }
+  .copy_writing {
+    color: white;
+    font-family: emirate;
+    margin-top: 0px;
+  }
+  .skills_section {
+    background-color: #f4f4f0;
+  }
+  .parent4 {
+    margin-left: 30px;
+    width: auto;
+    height: auto;
+    display: grid;
+    overflow-y: hidden;
+    grid-template-columns: repeat(1, 345px);
+    grid-template-rows: repeat(4, 100px);
+    row-gap: 20px;
+    .child4 {
+      padding-left: 10px;
+      border-left: 3px #e5a138 solid;
+    }
+    .one4 {
+      .main_writing {
+        font-size: 1.5rem;
+        font-family: emirate;
+      }
+      .sub_writing {
+        font-family: emirate;
+        font-size: 0.93rem;
+        color: #14243ab9;
+      }
+    }
+    .two4 {
+      .main_writing {
+        font-size: 1.4rem;
+        font-family: emirate;
+      }
+      .sub_writing {
+        font-family: emirate;
+        font-size: 0.93rem;
+        color: #14243ab9;
+      }
+    }
+    .three4 {
+      .main_writing {
+        font-size: 1.4rem;
+        font-family: emirate;
+      }
+      .sub_writing {
+        font-family: emirate;
+        font-size: 0.93rem;
+        color: #14243ab9;
+      }
+    }
+    .four4 {
+      .main_writing {
+        font-size: 1.3rem;
+        font-family: emirate;
+      }
+      .sub_writing {
+        font-family: emirate;
+        font-size: 0.93rem;
+        color: #14243ab9;
+      }
+    }
+  }
+  .child4:hover {
+    margin-left: 4px;
+    transform: scale(1.02);
+    width: 345px;
+  }
+  .bottom_line {
+    margin-right: 30px;
+    margin-left: 30px;
+    margin-top: 50px;
+    width: auto;
+    border: 0.01px solid lightgrey;
+  }
+  .monthly {
+    margin-left: 13%;
+    margin-top: 50px;
+    font-family: emirate;
+    font-size: larger;
+  }
+  .created_barchart5 {
+    transform: rotate(180deg);
+    margin-left: 30px;
+    margin-right: 30px;
+    column-gap: 8px;
+    margin-top: 10px;
+    display: flex;
+    /* border: 1px grey solid; */
+    border-radius: 20px;
+    box-shadow: 4px 4px 4px 4px lightgrey;
+    width: auto;
+    height: 250px;
+    background-color: white;
+  }
+  .barchartIN {
+    width: 30px;
+    height: 200px;
+    border: none green solid;
+  }
+  .elevenIN {
+    height: 50px;
+    background-color: rgb(241, 121, 121);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .tenIN {
+    height: 100px;
+    background-color: rgb(193, 238, 187);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .nineIN {
+    height: 80px;
+    background-color: rgb(209, 235, 206);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .eightIN {
+    height: 170px;
+    background-color: rgb(10, 190, 10);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .sevenIN {
+    background-color: rgb(173, 231, 185);
+    height: 110px;
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .sixIN {
+    height: 50px;
+    background-color: rgb(241, 121, 121);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .fiveIN {
+    height: 70px;
+    background-color: rgb(236, 158, 158);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .fourIN {
+    height: 130px;
+    background-color: rgb(124, 228, 110);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .threeIN {
+    height: 170px;
+    background-color: rgb(10, 190, 10);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .twoIN {
+    height: 190px;
+    background-color: rgb(0, 128, 21);
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .oneIN {
+    height: 20px;
+    background-color: red;
+    animation-name: lineincrease;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+  .whatsapp-section{
+    justify-items: center;
+    margin-bottom: 30px;
+    width: 90%;
+    border: none solid gray;
+    height: max-content;
+    padding-bottom: 30px;
+    margin-left: 25px;
+    border-radius: 10px;
+    box-shadow: lightgrey 2px 2px 2px 4px;
+   
+  }
+  .whatsapp-section p{
+        color: #14243a;
+        font-family: emirate;
+    }
+  .whatsapp-section h3{
+    margin-top: 10px;
+    font-family: emirate;
+      color: #14243a;
+  }
+  input{
+    margin-left: 10px;
+    outline: none;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border: green 2px solid;
+    font-family: emirate;
+    height: 50px;
+    width: 300px;
+    outline: none;
+    border-radius: 10px;
+  }
+  input:focus{
+    border: 2px solid black;
+  }
+  input::placeholder{
+     color: #14243a;  
+     font-size: 15px;
+  }
+
+  .message{
+    margin-left: 10px;
+    outline: none;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border: green 2px solid;
+    font-family: emirate;
+    height: 100px;
+    width: 300px;
+    outline: none;
+    border-radius: 10px;
+  }
+  .whatsapp-btn{
+    justify-self: center;
+    width: 50%;
+    height: 40px;
+    border: 2px solid white;
+    background-color: green;
+    margin-top: 30px;
+    margin-left:75px;
+    border-radius: 10px;
+    align-content: center;
+    color: white;
+    font-family: emirate;
+  }
+   
+  .whatsapp-btn:hover{
+    border: green 2px solid;
+  }
+
+
+}
+
+@keyframes lineincrease {
+  20% {
+    transform: scaleY(1.2);
+  }
+}
+
+/*  */

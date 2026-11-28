@@ -1,0 +1,536 @@
+*{
+    margin-top: 0%;
+    margin-left: 0%;
+    margin-bottom: 3%;
+    margin-right: 0%;
+    box-sizing: border-box; 
+    overflow-x: visible;
+    overflow-y: visible;
+}
+
+ .navbar{
+    display: flex;
+    width: 100%;
+    height: 8vh;
+    background-color: #14243A;
+    overflow-x: visible;
+    justify-content: space-between;
+  .navlogo{
+    width: 100px;
+    border: none solid red;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    background-image: url(./Assets/Gemini_Generated_Image_grvqoogrvqoogrvq.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border-radius: 5px;
+  }
+  .menu{
+    margin-right: 30px;
+    width: 37px;
+    border: none solid red;
+    height: 38px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    position: relative;
+  }
+  .dropdown{
+    font-family: emirate;
+    row-gap: 20px;
+    padding-top: 10px;
+    padding-left: 20px;
+    display: none;
+    flex-direction: column;
+    width: 200px;
+    border: none solid red;
+    background-color:none;
+    position: absolute;
+    height: 230px;
+    top: 0;
+    right: 0px;
+    border-radius: 10px;
+    .dropdownlink{
+     color: white;
+      text-decoration: none;
+    }
+  }
+ }
+ .menu:hover{
+  .dropdown{
+    display: flex;
+    background-color: #14243A;
+  }
+ }
+ .dropdownlink:hover{
+  align-content: center;
+  padding-left: 10px;
+  width: 150px;
+  height: 40px;
+  border-radius: 5px;
+  background-color: gray;
+ }
+ body{
+  overflow-x: hidden;
+  }
+
+.main{
+  width: auto;
+  height: max-content;
+  .description{
+    margin-top: 20px;
+    margin-left: 10px;
+    font-size: 2rem;
+    font-family: ayo;
+  }
+  .writingup{
+    color: gray;
+    margin-left: 10px;
+    font-family: emirate;
+    font-size: 1.2rem;
+    margin-top: -15px;
+
+  }
+  .student_dashboard{
+    margin-top: 30px;
+    width: 800px;
+    border: 1px white solid;
+    box-shadow: 3px 3px 3px 1px #14243A;
+    background-color: #14243A;
+    color: white;
+
+    border-radius: 20px;
+    height: max-content;
+    padding-bottom: 10px;
+    margin-left: 38px;
+    .dataset{
+      margin-top: 10px;
+      margin-left: 10px;
+      font-family: emirate;
+    }
+    .datasetimage{
+      margin-top: 10px;
+      width:600px;
+      height: 250px;
+      background-color: white;
+      border-radius: 10px;
+     box-shadow: 1px 1px 1px 3px lightgray;
+      border: 1px solid white;
+      background-image: url(./Assets/absentisim01.png);
+      margin-left: 10px;
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+    .dataset2{
+      margin-top: 10px;
+      margin-left: 10px;
+      font-family: emirate;
+    }
+    .datasetimage2{
+      margin-top: 10px;
+      width:600px;
+      height: 250px;
+      background-color: white;
+
+      border-radius: 10px;
+     box-shadow: 1px 1px 1px 3px lightgray;
+      border: 1px solid white;
+      background-image: url(./Assets/dashboard-one.png);
+      margin-left: 10px;
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+     .dataset3{
+      margin-top: 10px;
+      margin-left: 10px;
+      font-family: emirate;
+    }
+    .writing1{
+      width: auto;
+      height: auto;
+      margin-left: 10px;
+      color: white;
+      font-family: emirate;
+      font-size: 0.8rem;
+    }
+    .datasetimage3{
+      margin-top: 10px;
+      border-radius: 10px;
+      width:600px;
+      height: 250px;
+      background-color: white;
+     box-shadow: 1px 1px 1px 3px lightgray;
+      border: 1px solid white;
+      background-image: url(./Assets/dashboard-2.png);
+      margin-left: 10px;
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+      margin-bottom: 10px;
+    }
+  }
+  .overview{
+      margin-left: 10px;
+      font-family: ayo;
+      font-size: 1.5rem;
+      margin-top: 20px;
+      
+    }
+    .excel{
+      margin-top: 10px;
+      margin-left: 10px;
+      color: gray;
+      font-family: emirate;
+      font-size: 1rem;
+    }
+   .parents{
+    display: grid; 
+    width: 95%;
+    margin-left: 10px;
+    row-gap: 5px;
+    column-gap: 5px;
+    height: auto;
+    border:none solid red;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,80px);
+
+    
+  }
+  .childs{
+    justify-items: center;
+    align-content: center;
+    font-family: emirate;
+    border-radius: 4px;
+    position: relative;
+    z-index: 1;
+    cursor: pointer;
+    transition: transform 0.35s ease, filter 0.35s ease;
+  }
+  .ones{
+    border-right: 2px solid aliceblue;
+    border-bottom: 2px solid aliceblue;
+    border-top: 2px solid aliceblue;
+    border-left: solid 3px blue;
+  }
+  .twos{
+    border-right: 2px solid aliceblue;
+    border-bottom: 2px solid aliceblue;
+    border-top: 2px solid aliceblue;
+    border-left: solid 3px green;
+
+  }
+  .threes{
+     border-right: 2px solid aliceblue;
+    border-bottom: 2px solid aliceblue;
+    border-top: 2px solid aliceblue;
+    border-left: solid 3px red;
+
+  }
+  .fours{
+    border-right: 2px solid aliceblue;
+    border-bottom: 2px solid aliceblue;
+    border-top: 2px solid aliceblue;
+    border-left: solid 3px yellow;
+
+  }
+  
+   .parents:hover .childs:not(:hover){
+    filter: blur(4px);
+   }
+
+  .parent{
+    display: grid;
+    grid-template-columns: repeat(2,140px);
+    grid-template-rows: repeat(1,45px);
+    margin-top: 50px;
+    margin-left: 36px;
+    /* column-gap: 30px; */
+    justify-content: space-between;
+    margin-right: 510px;
+  }
+  .child{
+    font-family: emirate;
+    color: #14243A;
+    text-decoration: none;
+    padding-left: 5px;
+    align-content: center;
+    border-radius: 10px;
+    border: 1px navy solid;
+  }
+  .arrow{
+    margin-bottom: -5px;
+  }
+  .child:hover{
+     background-color: #14243A;
+     color: white;
+     border: none;
+  }
+}
+.key{
+  font-size: 1.2rem;
+  margin-left: 10px;
+  font-family: emirate;
+}
+.skils{
+  font-family: emirate;
+}
+
+.footer{
+  margin-top: 10px;
+  border-radius: 3px;
+  padding-top: 20px;
+  padding-bottom: 10px;
+  display: none;
+  height: max-content;
+  background-color: #14243A;
+  .Y2026{
+  column-gap: 10px;
+  font-family: emirate;
+    display: flex;
+    color: white;
+    .copy_writing{
+      
+    }
+  }
+
+}
+
+@font-face {
+  font-family: emirate;
+  src: url(./Assets/Emirates-Bold.ttf);
+}
+@font-face {
+  font-family: ayo;
+  src: url(./Assets/BlackOpsOne-Regular.ttf);
+}
+body{
+  background-color: white;
+}
+
+@media (width<=780px) {
+
+ .navbar{
+    display: flex;
+    width: 100%;
+    height: 8vh;
+    background-color: #14243A;
+    overflow-x: visible;
+    justify-content: space-between;
+  .navlogo{
+    width: 100px;
+    border: none solid red;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-left: 30px;
+    background-image: url(./Assets/Gemini_Generated_Image_grvqoogrvqoogrvq.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border-radius: 5px;
+  }
+  .menu{
+    margin-right: 30px;
+    width: 37px;
+    border: none solid red;
+    height: 38px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    position: relative;
+  }
+  .dropdown{
+    font-family: emirate;
+    row-gap: 20px;
+    padding-top: 10px;
+    padding-left: 20px;
+    display: none;
+    flex-direction: column;
+    width: 200px;
+    border: none solid red;
+    background-color:none;
+    position: absolute;
+    height: 230px;
+    top: 0;
+    right: 0px;
+    border-radius: 10px;
+    .dropdownlink{
+     color: white;
+      text-decoration: none;
+    }
+  }
+ }
+ .menu:hover{
+  .dropdown{
+    display: flex;
+    background-color: #14243A;
+  }
+ }
+ .dropdownlink:hover{
+  align-content: center;
+  padding-left: 10px;
+  width: 150px;
+  height: 40px;
+  border-radius: 5px;
+  background-color: gray;
+ }
+ body{
+  overflow-x: hidden;
+  }
+
+.main{
+  width: auto;
+  height: max-content;
+  .description{
+    margin-top: 20px;
+    margin-left: 10px;
+    font-family: ayo;
+  }
+  .writingup{
+    color: gray;
+    margin-left: 10px;
+    font-family: emirate;
+    margin-top: 10px;
+
+  }
+  .student_dashboard{
+    margin-top: 30px;
+    width: 91%;
+    border: 1px white solid;
+    border-radius: 20px;
+    padding-bottom: 10px;
+    height: max-content;
+    margin-left: 18px;
+    box-shadow: 3px 3px 3px 1px #14243A;  
+    .dataset{
+      margin-top: 10px;
+      margin-left: 10px;
+      font-family: emirate;
+    }
+    .datasetimage{
+      margin-top: 10px;
+      width:93%;
+      border-radius: 10px;
+      height: 127px;
+     box-shadow: 1px 1px 1px 3px lightgray;
+      border: 1px solid white;
+      background-image: url(./Assets/absentisim01.png);
+      margin-left: 10px;
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+    .dataset2{
+      margin-top: 10px;
+      margin-left: 10px;
+      font-family: emirate;
+    }
+    .datasetimage2{
+      margin-top: 10px;
+      width:93%;
+      border-radius: 10px;
+      height: 127px;
+     box-shadow: 1px 1px 1px 3px lightgray;
+      border: 1px solid white;
+      background-image: url(./Assets/dashboard-one.png);
+      margin-left: 10px;
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+     .dataset3{
+      margin-top: 10px;
+      margin-left: 10px;
+      font-family: emirate;
+    }
+    .writing1{
+      width: auto;
+      height: auto;
+      margin-left: 10px;
+      color: white;
+      font-family: emirate;
+      font-size: 0.8rem;
+    }
+    .datasetimage3{
+      margin-top: 10px;
+      width:93%;
+      border-radius: 10px;
+      height: 127px;
+      box-shadow: 1px 1px 1px 3px lightgray;
+      border: 1px solid white;
+      background-image: url(./Assets/dashboard-2.png);
+      margin-left: 10px;
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+      margin-bottom: 10px;
+    }
+  }
+  .excel{
+      margin-top: 10px;
+      margin-left: 10px;
+      color: gray;
+      font-family: emirate;
+      font-size: 0.8rem;
+    }
+    .overview{
+      margin-left: 10px;
+      font-family: ayo;
+      font-size: 1rem;
+      margin-top: 20px;
+   }
+  .parent{
+    display: grid;
+    grid-template-columns: repeat(2,140px);
+    grid-template-rows: repeat(1,45px);
+    margin-top: 50px;
+    margin-left: 36px;
+    column-gap: 30px;
+  }
+  .child{
+    font-family: emirate;
+    color: #14243A;
+    text-decoration: none;
+    padding-left: 5px;
+    align-content: center;
+    border-radius: 10px;
+    border: 1px navy solid;
+  }
+  .arrow{
+    margin-bottom: -5px;
+  }
+  .child:hover{
+     background-color: #14243A;
+     color: white;
+     border: none;
+  }
+}
+
+.footer{
+  margin-top: 10px;
+  border-radius: 3px;
+  padding-top: 20px;
+  padding-bottom: 10px;
+  display: none;
+  height: max-content;
+  background-color: #14243A;
+  .Y2026{
+  column-gap: 10px;
+  font-family: emirate;
+    display: flex;
+    color: white;
+    .copy_writing{
+      
+    }
+  }
+}
+.key{
+  font-size: 1.2rem;
+  margin-left: 10px;
+  font-family: emirate;
+}
+.skils{
+  font-family: emirate;
+}
+}
